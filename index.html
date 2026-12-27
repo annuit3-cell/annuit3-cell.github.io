@@ -10,6 +10,7 @@
   <meta name="author" content="강동·하남 · 성동·동대문 소식통 정보 허브">
   <meta name="theme-color" content="#14538a">
   <link rel="canonical" href="https://annuit3-cell.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%2314538a'/%3E%3Ctext%20x='32'%20y='45'%20font-size='34'%20font-weight='800'%20text-anchor='middle'%20fill='%23ffffff'%20font-family='sans-serif'%3E%EC%86%8C%3C/text%3E%3C/svg%3E">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
@@ -17,7 +18,13 @@
   <meta property="og:title" content="강동·하남 · 성동·동대문 소식통 | 지원금·청약·일자리·맛집 카페 정보 허브">
   <meta property="og:description" content="구청·교육청 기간제 공고, 지원금, 청약, 일자리, 지역 알짜정보와 맛집 소식을 나누는 당근 카페 1·2호 통합 정보 허브.">
   <meta property="og:url" content="https://annuit3-cell.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://annuit3-cell.github.io/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="강동·하남 · 성동·동대문 소식통 지원금·청약·일자리·맛집 카페 정보 허브">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://annuit3-cell.github.io/og-image.png">
   <meta name="twitter:title" content="강동·하남 · 성동·동대문 소식통 | 지원금·청약·일자리·맛집 카페 정보 허브">
   <meta name="twitter:description" content="구청·교육청 기간제 공고, 지원금, 청약, 일자리, 지역 알짜정보와 맛집 소식 — 당근 카페 1·2호 바로가기.">
 
@@ -51,11 +58,23 @@
         "name": "강동·하남 · 성동·동대문 소식통 정보 허브",
         "inLanguage": "ko-KR",
         "isPartOf": { "@id": "https://annuit3-cell.github.io/#website" },
-        "about": ["강동구", "하남시", "성동구", "동대문구", "기간제 공고", "지원금", "청약", "일자리", "지역 정보", "맛집"],
+        "image": "https://annuit3-cell.github.io/og-image.png",
+        "about": [
+          { "@type": "Thing", "name": "강동구" },
+          { "@type": "Thing", "name": "하남시" },
+          { "@type": "Thing", "name": "성동구" },
+          { "@type": "Thing", "name": "동대문구" },
+          { "@type": "Thing", "name": "기간제 공고" },
+          { "@type": "Thing", "name": "지원금" },
+          { "@type": "Thing", "name": "청약" },
+          { "@type": "Thing", "name": "일자리" },
+          { "@type": "Thing", "name": "지역 정보" },
+          { "@type": "Thing", "name": "맛집" }
+        ],
         "hasPart": [
           {
             "@type": "WebPage",
-            "@id": "https://annuit3-cell.github.io/seongdong-xi-riverview.html",
+            "@id": "https://annuit3-cell.github.io/seongdong-xi-riverview.html#webpage",
             "url": "https://annuit3-cell.github.io/seongdong-xi-riverview.html",
             "name": "성동자이리버뷰(2027년 2월 입주 예정) 입주·생활 정보 허브"
           }
@@ -147,7 +166,7 @@
       background:linear-gradient(135deg,var(--blue),var(--accent));
       color:#fff;display:grid;place-items:center;font-size:16px;font-weight:900;
     }
-    .brand small{display:block;font-weight:600;color:var(--muted);font-size:11px;letter-spacing:0}
+    .brand small{display:block;font-weight:600;color:var(--muted);font-size:13px;letter-spacing:0}
     nav.top{display:flex;gap:6px;flex-wrap:wrap}
     nav.top a{
       text-decoration:none;color:var(--navy);font-size:14px;font-weight:600;
@@ -194,9 +213,9 @@
 
     .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-24px;position:relative;z-index:2}
     .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
-    .stat .k{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.02em}
+    .stat .k{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.02em}
     .stat .v{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.01em;line-height:1.35;margin-top:4px}
-    .stat .s{font-size:12px;color:var(--muted);margin-top:2px}
+    .stat .s{font-size:13px;color:var(--muted);margin-top:2px}
 
     .cafes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
     .cafe-card{
@@ -207,7 +226,7 @@
     .cafe-card.c2{border-top:5px solid var(--accent)}
     .cafe-card .no{
       display:inline-flex;align-items:center;gap:6px;width:fit-content;
-      font-size:12px;font-weight:800;letter-spacing:.02em;
+      font-size:13px;font-weight:800;letter-spacing:.02em;
       border-radius:999px;padding:4px 10px;
     }
     .cafe-card.c1 .no{color:#9a4a00;background:var(--carrot-soft)}
@@ -217,13 +236,13 @@
     .cafe-card p.desc{margin:0;color:var(--ink);font-size:15px}
     .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
     .chip{
-      display:inline-block;font-size:12px;font-weight:700;color:var(--accent);
+      display:inline-block;font-size:13px;font-weight:700;color:var(--accent);
       background:var(--accent-soft);border-radius:999px;padding:3px 9px;white-space:nowrap;
     }
     .cafe-card.c1 .chip{color:#9a4a00;background:var(--carrot-soft)}
     .cafe-card .actions{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:6px}
     .cafe-card .actions .btn{width:100%}
-    .cafe-card .url{font-size:12px;color:var(--muted);word-break:break-all}
+    .cafe-card .url{font-size:13px;color:var(--muted);word-break:break-all}
 
     .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
     .info{
@@ -246,7 +265,7 @@
 
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 0;list-style:none;padding:0}
     .steps li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
-    .steps li b{display:block;color:var(--accent);font-size:12px;margin-bottom:2px}
+    .steps li b{display:block;color:var(--accent);font-size:13px;margin-bottom:2px}
 
     .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
     .faq summary{cursor:pointer;font-weight:800;color:var(--navy);padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
@@ -259,14 +278,17 @@
     footer.site a{color:#e7f0f9}
     footer.site .foot-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     footer.site .cafe-links{display:flex;flex-direction:column;gap:4px}
-    footer.site .disclaimer{max-width:700px;margin:12px 0 0;color:#93abc2;font-size:12.5px;line-height:1.7}
+    footer.site .disclaimer{max-width:700px;margin:12px 0 0;color:#93abc2;font-size:13px;line-height:1.7}
 
     @media (max-width:860px){
       .stats{grid-template-columns:repeat(2,1fr);margin-top:-20px}
       .cafes{grid-template-columns:1fr}
       .grid4{grid-template-columns:repeat(2,1fr)}
       .steps{grid-template-columns:1fr}
-      nav.top{display:none}
+      .site-bar{flex-wrap:wrap;gap:8px;padding:10px 0 8px}
+      nav.top{display:flex;width:100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:3px}
+      nav.top a{flex:0 0 auto;white-space:nowrap;font-size:13.5px;padding:6px 11px;background:var(--sky);border-color:#cfe2f5}
+      nav.top a:first-child{background:var(--accent-soft);border-color:#9bcec9}
     }
     @media (max-width:520px){
       .wrap{padding:0 14px}
@@ -484,7 +506,7 @@
       ※ 이 페이지는 당근 카페 「강동·하남 소식통|지원금·청약·일자리·맛집」과 「성동·동대문 소식통|지원금·청약·일자리·맛집」의 정보를 안내하는 비공식 정보 허브입니다.
       공고·지원금·청약 일정과 조건은 반드시 해당 기관의 공식 공고문을 기준으로 확인해 주세요.
     </p>
-    <p style="margin:10px 0 0;color:#93abc2;font-size:12.5px">최종 업데이트: 2026년 12월 26일</p>
+    <p style="margin:10px 0 0;color:#93abc2;font-size:13px">최종 업데이트: 2026년 12월 27일</p>
   </div>
 </footer>
 
